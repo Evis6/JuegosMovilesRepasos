@@ -15,4 +15,18 @@
         <item name="android:gravity">center</item>
     </style>
 
+    <!--
+        Estilo del repaso 1ª evaluación.
+        El enunciado pide que estos 5 atributos estén definidos AQUÍ (themes.xml):
+        tamaño 15sp, negrita, mayúsculas (android:textAllCaps), padding 5dp y texto centrado.
+        Después se aplica en el layout con style="@style/EstiloCeldaRepaso".
+    -->
+    <style name="EstiloCeldaRepaso">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:padding">5dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
 </resources>

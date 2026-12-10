@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    REPASO 1ª EVALUACIÓN · Mosaico de TextViews.
+
+    Todo está construido con LinearLayouts anidados (requisito del enunciado).
+    Medidas: cuadrados 100dp, rectángulos 200dp y el primero (BLANCO) 300dp de ancho.
+
+    La rejilla mental es de 3 columnas x 6 filas de 100dp:
+
+        [        BLANCO 300x100        ]
+        [ ROJO  ][ NARANJA ][ AMARILLO ]
+        [100x200][   VERDE 200x100    ]
+        [   CIÁN 200x100   ][ GRIS    ]
+        [ AZUL ][ VIOLETA  ][100x200  ]
+        [100x200][100x200  ][ NEGRO   ]
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/repasoRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/repaso_fondo">
+
+    <!-- Bloque de 300dp de ancho que contiene todo el mosaico -->
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Fila 1: BLANCO 300x100 -->
+        <TextView
+            android:id="@+id/tvBlanco"
+            style="@style/EstiloCeldaRepaso"
+            android:layout_width="300dp"
+            android:layout_height="100dp"
+            android:background="@color/repaso_blanco"
+            android:text="@string/celda_blanco"
+            android:textColor="@color/repaso_negro" />
+
+        <!-- Filas 2 y 3 (200dp de alto): ROJO a la izquierda + columna de 200dp -->
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvRojo"
+                style="@style/EstiloCeldaRepaso"
+                android:layout_width="100dp"
+                android:layout_height="200dp"
+                android:background="@color/repaso_rojo"
+                android:text="@string/celda_rojo"
+                android:textColor="@color/repaso_blanco" />
+
+            <LinearLayout
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="200dp"
+                    android:layout_height="100dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvNaranja"
+                        style="@style/EstiloCeldaRepaso"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:background="@color/repaso_naranja"
+                        android:text="@string/celda_naranja"
+                        android:textColor="@color/repaso_negro" />
+
+                    <TextView
+                        android:id="@+id/tvAmarillo"
+                        style="@style/EstiloCeldaRepaso"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:background="@color/repaso_amarillo"
+                        android:text="@string/celda_amarillo"
+                        android:textColor="@color/repaso_negro" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvVerde"
+                    style="@style/EstiloCeldaRepaso"
+                    android:layout_width="200dp"
+                    android:layout_height="100dp"
+                    android:background="@color/repaso_verde"
+                    android:text="@string/celda_verde"
+                    android:textColor="@color/repaso_negro" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Filas 4, 5 y 6 (300dp de alto) -->
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="200dp"
+                android:layout_height="300dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvCian"
+                    style="@style/EstiloCeldaRepaso"
+                    android:layout_width="200dp"
+                    android:layout_height="100dp"
+                    android:background="@color/repaso_cian"
+                    android:text="@string/celda_cian"
+                    android:textColor="@color/repaso_negro" />
+
+                <LinearLayout
+                    android:layout_width="200dp"
+                    android:layout_height="200dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvAzul"
+                        style="@style/EstiloCeldaRepaso"
+                        android:layout_width="100dp"
+                        android:layout_height="200dp"
+                        android:background="@color/repaso_azul"
+                        android:text="@string/celda_azul"
+                        android:textColor="@color/repaso_blanco" />
+
+                    <TextView
+                        android:id="@+id/tvVioleta"
+                        style="@style/EstiloCeldaRepaso"
+                        android:layout_width="100dp"
+                        android:layout_height="200dp"
+                        android:background="@color/repaso_violeta"
+                        android:text="@string/celda_violeta"
+                        android:textColor="@color/repaso_blanco" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="100dp"
+                android:layout_height="300dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvGris"
+                    style="@style/EstiloCeldaRepaso"
+                    android:layout_width="100dp"
+                    android:layout_height="200dp"
+                    android:background="@color/repaso_gris"
+                    android:text="@string/celda_gris"
+                    android:textColor="@color/repaso_blanco" />
+
+                <TextView
+                    android:id="@+id/tvNegro"
+                    style="@style/EstiloCeldaRepaso"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:background="@color/repaso_negro"
+                    android:text="@string/celda_negro"
+                    android:textColor="@color/repaso_blanco" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

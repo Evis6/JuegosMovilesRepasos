@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Diálogo para elegir color (el enunciado pide un ConstraintLayout).
+    Contiene: título 18sp negrita + RadioGroup (solo se puede elegir uno) + CardView "Aplicar color".
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialogo"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTituloColor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/elige_color"
+        android:textColor="@color/repaso_blanco"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- RadioGroup = lista de opciones EXCLUYENTES (solo una marcada) -->
+    <RadioGroup
+        android:id="@+id/rgColores"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloColor">
+
+        <RadioButton
+            android:id="@+id/rbBlanco"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_blanco"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbRojo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_rojo"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbNaranja"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_naranja"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbAmarillo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_amarillo"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbVerde"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_verde"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbCian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_cian"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbAzul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_azul"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbVioleta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_violeta"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbGris"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_gris"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbNegro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/c_negro"
+            android:textAllCaps="true"
+            android:textColor="@color/repaso_blanco"
+            android:textStyle="bold" />
+    </RadioGroup>
+
+    <!-- CardView con el mismo color de fondo que la aplicación -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvAplicarColor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/repaso_fondo"
+        app:cardCornerRadius="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rgColores">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/aplicar_color"
+            android:textColor="@color/repaso_blanco"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

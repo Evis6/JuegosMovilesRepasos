@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo del diálogo: rectángulo claro con esquinas redondeadas -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/repaso_dialogo" />
+    <corners android:radius="16dp" />
+</shape>

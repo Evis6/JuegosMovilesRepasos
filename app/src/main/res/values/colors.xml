@@ -30,4 +30,18 @@
     <color name="memory_carta_amarillo">#FDD835</color>
     <color name="memory_carta_azul">#283593</color>
     <color name="memory_carta_celeste">#4FC3F7</color>
+
+    <!-- Colores del repaso del mosaico (tomados del enunciado) -->
+    <color name="repaso_fondo">#5E35B1</color>
+    <color name="repaso_dialogo">#DF6DFF</color>
+    <color name="repaso_blanco">#ECECEC</color>
+    <color name="repaso_rojo">#FF0000</color>
+    <color name="repaso_naranja">#FF9100</color>
+    <color name="repaso_amarillo">#F7FF00</color>
+    <color name="repaso_verde">#76FF03</color>
+    <color name="repaso_cian">#00FFE1</color>
+    <color name="repaso_gris">#515151</color>
+    <color name="repaso_azul">#0023FF</color>
+    <color name="repaso_violeta">#D100FF</color>
+    <color name="repaso_negro">#000000</color>
 </resources>

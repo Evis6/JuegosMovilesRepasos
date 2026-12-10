@@ -42,5 +42,9 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnDotHunter).setOnClickListener {
             startActivity(Intent(this, DotHunterActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnRepasoColores).setOnClickListener {
+            startActivity(Intent(this, RepasoColoresActivity::class.java))
+        }
     }
 }

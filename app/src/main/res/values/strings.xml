@@ -6,4 +6,30 @@
     <string name="amarillo">AMARILLO</string>
     <string name="initial_message1">Score 10 points hunting black dots.\nDon\'t crash with green circles!</string>
     <string name="initial_message2">Press arrow buttons to move...</string>
+
+    <!-- Repaso 1ª evaluación: mosaico de colores -->
+    <string name="menu_repaso_colores">Colores (Repaso 1ª Eva)</string>
+    <string name="celda_blanco">BLANCO</string>
+    <string name="celda_rojo">ROJO</string>
+    <string name="celda_naranja">NARANJA</string>
+    <string name="celda_amarillo">AMARILLO</string>
+    <string name="celda_verde">VERDE</string>
+    <string name="celda_cian">CIÁN</string>
+    <string name="celda_gris">GRIS</string>
+    <string name="celda_azul">AZUL</string>
+    <string name="celda_violeta">VIOLETA</string>
+    <string name="celda_negro">NEGRO</string>
+
+    <string name="elige_color">Elige un color</string>
+    <string name="aplicar_color">Aplicar color</string>
+    <string name="c_blanco">BLANCO</string>
+    <string name="c_rojo">ROJO</string>
+    <string name="c_naranja">NARANJA</string>
+    <string name="c_amarillo">AMARILLO</string>
+    <string name="c_verde">VERDE</string>
+    <string name="c_cian">CIÁN</string>
+    <string name="c_gris">GRIS</string>
+    <string name="c_azul">AZUL</string>
+    <string name="c_violeta">VIOLETA</string>
+    <string name="c_negro">NEGRO</string>
 </resources>
