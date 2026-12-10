@@ -46,5 +46,9 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnRepasoColores).setOnClickListener {
             startActivity(Intent(this, RepasoColoresActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnPixelArt).setOnClickListener {
+            startActivity(Intent(this, PixelArtActivity::class.java))
+        }
     }
 }

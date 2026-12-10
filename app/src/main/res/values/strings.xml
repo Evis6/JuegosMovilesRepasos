@@ -32,4 +32,11 @@
     <string name="c_azul">AZUL</string>
     <string name="c_violeta">VIOLETA</string>
     <string name="c_negro">NEGRO</string>
+
+    <!-- Pixel Art 5x10 -->
+    <string name="menu_pixel_art">Pixel Art 5×10</string>
+    <string name="pixel_titulo">PIXEL ART</string>
+    <string name="pixel_subtitulo">Toca una casilla y elige un color</string>
+    <string name="pixel_limpiar">LIMPIAR</string>
+    <string name="pixel_elegir_color">Elige un color</string>
 </resources>

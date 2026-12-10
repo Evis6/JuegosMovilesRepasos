@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla del Pixel Art.
+
+    El tablero lo creamos en código (PixelArtActivity) porque son 50 casillas:
+    escribirlas a mano en el XML sería larguísimo. Aquí solo dejamos el hueco:
+    un LinearLayout vertical vacío que se rellenará con 10 filas.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pixelRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/pixel_fondo"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pixel_titulo"
+        android:textColor="@color/pixel_blanco"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/pixel_subtitulo"
+        android:textColor="@color/pixel_texto_suave"
+        android:textSize="14sp" />
+
+    <!--
+        Tablero: LinearLayout VERTICAL vacío.
+        En el código se le añadirán 10 LinearLayout HORIZONTALES (las filas),
+        y cada fila tendrá 5 casillas. Total: 5 x 10 = 50 casillas.
+    -->
+    <LinearLayout
+        android:id="@+id/tablero"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@color/pixel_borde"
+        android:orientation="vertical"
+        android:padding="4dp" />
+
+    <Button
+        android:id="@+id/btnLimpiar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/pixel_limpiar" />
+
+</LinearLayout>

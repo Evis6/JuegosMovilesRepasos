@@ -46,6 +46,14 @@
         android:layout_width="250dp"
         android:layout_height="wrap_content"
         android:text="@string/menu_repaso_colores"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnPixelArt"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_pixel_art"
         android:textSize="20sp" />
 
 </LinearLayout>

@@ -37,6 +37,10 @@
         <activity
             android:name=".RepasoColoresActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".PixelArtActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

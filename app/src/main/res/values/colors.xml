@@ -44,4 +44,22 @@
     <color name="repaso_azul">#0023FF</color>
     <color name="repaso_violeta">#D100FF</color>
     <color name="repaso_negro">#000000</color>
+
+    <!-- Colores del Pixel Art -->
+    <color name="pixel_fondo">#263238</color>
+    <color name="pixel_borde">#000000</color>
+    <color name="pixel_vacio">#E0E0E0</color>
+    <color name="pixel_texto_suave">#B0BEC5</color>
+    <color name="pixel_blanco">#FFFFFF</color>
+    <color name="pixel_negro">#000000</color>
+    <color name="pixel_rojo">#F44336</color>
+    <color name="pixel_naranja">#FF9100</color>
+    <color name="pixel_amarillo">#F7FF00</color>
+    <color name="pixel_verde">#76FF03</color>
+    <color name="pixel_cian">#00FFE1</color>
+    <color name="pixel_azul">#0023FF</color>
+    <color name="pixel_violeta">#D100FF</color>
+    <color name="pixel_gris">#515151</color>
+    <color name="pixel_marron">#8D6E63</color>
+    <color name="pixel_rosa">#FF80AB</color>
 </resources>
