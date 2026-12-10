@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="3 en Raya"
+        android:textColor="@color/black"
+        android:background="#5563D0"
+        android:textStyle="bold"
+        android:textSize="48sp"
+        android:gravity="center">
+
+    </TextView>
+
+  <TextView
+      android:id="@+id/tvJugador"
+      android:layout_width="300dp"
+      android:layout_height="96dp"
+      app:layout_constraintTop_toBottomOf="@id/titulo"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+     android:layout_marginTop="40dp"
+      android:textSize="36sp"
+      android:text="Player 1"
+      android:textStyle="bold"
+      android:textColor="@color/black"
+      android:gravity="center_horizontal|center_vertical"
+      />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvJugador"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla00"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/fondo_casilla"
+                    android:src="@drawable/outline_circle_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla01"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_x_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla02"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_circle_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardCornerRadius="15dp"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla10"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_x_24"/>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla11"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_x_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla12"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_circle_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla20"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_circle_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla21"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_circle_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:cardCornerRadius="15dp"
+                android:layout_margin="2dp">
+
+                <ImageView
+                    android:id="@+id/ivCasilla22"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#5563D0"
+                    android:src="@drawable/outline_x_24"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

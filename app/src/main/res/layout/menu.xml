@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/Background_App"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Repaso Examen"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btnTresRaya"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="3 en Raya"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnMemory"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Memory"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnDotHunter"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Dot Hunter"
+        android:textSize="20sp" />
+
+</LinearLayout>

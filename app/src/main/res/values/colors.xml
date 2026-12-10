@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Background_App">#771EA4</color>
+    <color name="Rojo">#F80303</color>
+    <color name="Naranja">#FF3D00</color>
+    <color name="Amarillo">#FBEE00</color>
+    <color name="background_app_color">#620822</color>
+    <color name="Background_title">#A41111</color>
+    <color name="ImageView1">#0288D1</color>
+    <color name="ImageView2">#7B1FA2</color>
+    <color name="ImageView3">#EF4915</color>
+    <color name="ImageView4">#318035</color>
+    <color name="background_tablero">#F5F1B8</color>
+    <color name="casilla_fondo">#0097A7</color>
+    <color name="obstaculo_fondo">#39F53A</color>
+    <color name="obstaculo_centro">#006400</color>
+    <color name="verde_ganar">#00C000</color>
+    <color name="rojo_perder">#B00000</color>
+    <color name="color_jugador1">#43E94D</color>
+    <color name="color_jugador2">#DBE02D</color>
+    <color name="fondo_casilla">#5563D0</color>
+    <color name="memory_fondo">#F3E9F5</color>
+    <color name="memory_titulo_fondo">#2F114B</color>
+    <color name="memory_titulo_texto">#DC22BD</color>
+    <color name="memory_carta_teal">#00695C</color>
+    <color name="memory_carta_rojo">#E53935</color>
+    <color name="memory_carta_verde">#7CB342</color>
+    <color name="memory_carta_amarillo">#FDD835</color>
+    <color name="memory_carta_azul">#283593</color>
+    <color name="memory_carta_celeste">#4FC3F7</color>
+</resources>

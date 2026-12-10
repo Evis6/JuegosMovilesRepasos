@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RepasoExamen</string>
+    <string name="blanco">Blanco</string>
+    <string name="rojo">Rojo</string>
+    <string name="naranja">NARANJA</string>
+    <string name="amarillo">AMARILLO</string>
+    <string name="initial_message1">Score 10 points hunting black dots.\nDon\'t crash with green circles!</string>
+    <string name="initial_message2">Press arrow buttons to move...</string>
+</resources>
